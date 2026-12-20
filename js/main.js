@@ -85,7 +85,11 @@ const projects = [
         details: "Built a complete pharmacy web application serving both customers and pharmacists. Features shopping cart, 4 payment methods, prescription upload, and full inventory management.",
         highlights: ["Dual-role login", "Shopping cart & checkout", "4 payment methods", "Prescription management"],
         imagePosition: "center top",
-        link: "https://nadasobhy367-art.github.io/pharmacare"
+        link: "https://nadasobhy367-art.github.io/pharmacare",
+        links: [
+            { label: "View Live Project (demo sign-in)", url: "https://nadasobhy367-art.github.io/pharmacare" }
+        ],
+        note: "This demo opens on a sign-in screen with demo details already filled in. Press Sign In to go straight into the app."
     },
     {
         img: "images/lumiere.jpg",
@@ -210,7 +214,6 @@ function renderProjects() {
         </div>
         <div class="project-info">
             <h3>${p.title}</h3>
-            ${p.role ? `<p class="project-role">${p.role}</p>` : ''}
             <p>${p.desc}</p>
             <div class="project-tags">
                 ${p.tags.map(t => `<span class="tag">${t}</span>`).join('')}
@@ -267,6 +270,8 @@ function openModal(index) {
     ].join('');
     document.getElementById('modal-role').textContent = p.role || '';
     document.getElementById('modal-role').hidden = !p.role;
+    document.getElementById('modal-note').textContent = p.note || '';
+    document.getElementById('modal-note').hidden = !p.note;
     document.getElementById('modal-links').innerHTML = (p.links || [{ label: 'View Live Project', url: p.link }])
         .map(l => `<a href="${l.url}" target="_blank" rel="noopener noreferrer" class="project-link">${l.label} →</a>`)
         .join('');
