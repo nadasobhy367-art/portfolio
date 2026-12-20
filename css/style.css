@@ -796,6 +796,26 @@ body.light-mode #particles { display: none; }
     align-self: flex-start;
 }
 
+.contact-form button[type="submit"]:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.contact-form .form-status {
+    font-size: 0.92rem;
+    line-height: 1.6;
+    color: var(--primary);
+}
+
+.contact-form .form-status.is-error {
+    color: #ff6b6b;
+}
+
+.contact-form .form-status a {
+    color: inherit;
+    text-decoration: underline;
+}
+
 /* Footer */
 footer {
     background: var(--dark2);

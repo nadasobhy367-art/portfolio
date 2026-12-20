@@ -402,16 +402,45 @@ backToTopButton.addEventListener('click', () => {
     window.scrollTo({ top: 0, behavior: 'smooth' });
 });
 
-document.getElementById('contact-form').addEventListener('submit', (e) => {
-    e.preventDefault();
-    const [nameInput, emailInput, messageInput] = e.target.elements;
-    const subject = encodeURIComponent(`Freelance Project Inquiry from ${nameInput.value}`);
-    const body = encodeURIComponent(
-        `Name: ${nameInput.value}\nEmail: ${emailInput.value}\n\nProject Details:\n${messageInput.value}`
-    );
+const contactForm = document.getElementById('contact-form');
+const formStatus = document.getElementById('form-status');
 
-    window.location.href = `mailto:nadasobhy367@gmail.com?subject=${subject}&body=${body}`;
-    e.target.reset();
+function setFormStatus(message, isError) {
+    formStatus.innerHTML = message;
+    formStatus.classList.toggle('is-error', Boolean(isError));
+    formStatus.hidden = false;
+}
+
+contactForm.addEventListener('submit', async (event) => {
+    event.preventDefault();
+
+    const submitButton = contactForm.querySelector('button[type="submit"]');
+    const submitLabel = submitButton.textContent;
+
+    formStatus.hidden = true;
+    submitButton.disabled = true;
+    submitButton.textContent = 'Sending...';
+
+    try {
+        const response = await fetch(contactForm.action, {
+            method: 'POST',
+            body: new FormData(contactForm),
+            headers: { Accept: 'application/json' }
+        });
+        const result = await response.json();
+
+        if (!response.ok || !result.success) {
+            throw new Error(result.message || 'Submission failed');
+        }
+
+        contactForm.reset();
+        setFormStatus('Thanks! Your message was sent.');
+    } catch (error) {
+        setFormStatus('Something went wrong while sending. Please email me directly at <a href="mailto:nadasobhy367@gmail.com">nadasobhy367@gmail.com</a>.', true);
+    } finally {
+        submitButton.disabled = false;
+        submitButton.textContent = submitLabel;
+    }
 });
 
 const canvas = document.getElementById('particles');
