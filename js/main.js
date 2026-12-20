@@ -23,6 +23,31 @@ const skills = [
 
 const projects = [
     {
+        img: "images/noura-ai.jpg",
+        title: "NOURA AI — Multi-Cancer Early Detection Platform",
+        role: "Built the entire React and Tailwind CSS front end for NOURA AI, implemented front-end security features, and contributed to back-end development.",
+        desc: "Role-based healthcare platform for AI-assisted cancer screening, with a bilingual Arabic/English interface and protected routes.",
+        tags: ["React", "Tailwind CSS", "JavaScript", "Healthcare"],
+        details: "Graduation project. Role-based interfaces for admin, doctor, nurse and patient, a bilingual Arabic/English UI with dark mode, and front-end security including route protection, session timeout and input sanitization. The front end talks to a Python API that serves the four detection models.",
+        highlights: ["Role-based access", "Bilingual AR/EN UI", "Route protection & sessions", "Python model API"],
+        imagePosition: "center top",
+        link: "https://nadasobhy367-art.github.io/noura-ai/",
+        links: [
+            { label: "Live Demo", url: "https://nadasobhy367-art.github.io/noura-ai/" },
+            { label: "Source Code", url: "https://github.com/nadasobhy367-art/noura-ai" }
+        ]
+    },
+    {
+        img: "images/pharmaplus.jpg",
+        title: "Pharma+ — React Pharmacy App",
+        desc: "A React + Vite pharmacy app with product catalog, cart, stock validation, and admin dashboard.",
+        tags: ["React", "Vite", "JavaScript", "Web App"],
+        details: "Built with React and Vite. Features product search, category filtering, shopping cart with stock validation, toast notifications, and admin dashboard with inventory and order management.",
+        highlights: ["Built with React + Vite", "Cart with stock check", "Admin dashboard", "Order management"],
+        imagePosition: "center top",
+        link: "https://nadasobhy367-art.github.io/pharma-plus"
+    },
+    {
         img: "images/gym.jpg",
         title: "PowerZone Gym",
         desc: "Complete gym website with membership plans, trainer profiles, BMI calculator and class schedule.",
@@ -61,16 +86,6 @@ const projects = [
         highlights: ["Dual-role login", "Shopping cart & checkout", "4 payment methods", "Prescription management"],
         imagePosition: "center top",
         link: "https://nadasobhy367-art.github.io/pharmacare"
-    },
-    {
-        img: "images/pharmaplus.jpg",
-        title: "Pharma+ — React Pharmacy App",
-        desc: "A React + Vite pharmacy app with product catalog, cart, stock validation, and admin dashboard.",
-        tags: ["React", "Vite", "JavaScript", "Web App"],
-        details: "Built with React and Vite. Features product search, category filtering, shopping cart with stock validation, toast notifications, and admin dashboard with inventory and order management.",
-        highlights: ["Built with React + Vite", "Cart with stock check", "Admin dashboard", "Order management"],
-        imagePosition: "center top",
-        link: "https://nadasobhy367-art.github.io/pharma-plus"
     },
     {
         img: "images/lumiere.jpg",
@@ -195,6 +210,7 @@ function renderProjects() {
         </div>
         <div class="project-info">
             <h3>${p.title}</h3>
+            ${p.role ? `<p class="project-role">${p.role}</p>` : ''}
             <p>${p.desc}</p>
             <div class="project-tags">
                 ${p.tags.map(t => `<span class="tag">${t}</span>`).join('')}
@@ -202,7 +218,11 @@ function renderProjects() {
             <div class="project-highlights">
                 ${p.highlights.map(item => `<span>${item}</span>`).join('')}
             </div>
-            <a href="${p.link}" target="_blank" rel="noopener noreferrer" class="project-link">View Live Project</a>
+            <div class="project-links">
+                ${(p.links || [{ label: 'View Live Project', url: p.link }])
+                    .map(l => `<a href="${l.url}" target="_blank" rel="noopener noreferrer" class="project-link">${l.label}</a>`)
+                    .join('')}
+            </div>
         </div>
     </div>
 `).join('');
@@ -245,7 +265,11 @@ function openModal(index) {
         ...p.tags.map(t => `<span class="tag">${t}</span>`),
         ...p.highlights.map(item => `<span class="tag">${item}</span>`)
     ].join('');
-    document.getElementById('modal-link').href = p.link;
+    document.getElementById('modal-role').textContent = p.role || '';
+    document.getElementById('modal-role').hidden = !p.role;
+    document.getElementById('modal-links').innerHTML = (p.links || [{ label: 'View Live Project', url: p.link }])
+        .map(l => `<a href="${l.url}" target="_blank" rel="noopener noreferrer" class="project-link">${l.label} →</a>`)
+        .join('');
     modal.classList.add('open');
     document.body.classList.add('modal-open');
     modalContent.focus();
