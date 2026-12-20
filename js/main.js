@@ -35,7 +35,8 @@ const projects = [
         links: [
             { label: "Live Demo", url: "https://nadasobhy367-art.github.io/noura-ai/" },
             { label: "Source Code", url: "https://github.com/nadasobhy367-art/noura-ai" }
-        ]
+        ],
+        note: "The live demo opens on a demo sign-in screen. Pick a role and press Enter demo to look around with sample data, no account needed."
     },
     {
         img: "images/pharmaplus.jpg",
@@ -45,7 +46,11 @@ const projects = [
         details: "Built with React and Vite. Features product search, category filtering, shopping cart with stock validation, toast notifications, and admin dashboard with inventory and order management.",
         highlights: ["Built with React + Vite", "Cart with stock check", "Admin dashboard", "Order management"],
         imagePosition: "center top",
-        link: "https://nadasobhy367-art.github.io/pharma-plus"
+        link: "https://nadasobhy367-art.github.io/pharma-plus",
+        links: [
+            { label: "Live Demo", url: "https://nadasobhy367-art.github.io/pharma-plus" },
+            { label: "Source Code", url: "https://github.com/nadasobhy367-art/pharma-plus" }
+        ]
     },
     {
         img: "images/gym.jpg",
@@ -55,7 +60,11 @@ const projects = [
         details: "Designed a gym website that presents offers clearly and keeps visitors engaged with trainers, schedules, and fitness tools.",
         highlights: ["Membership pricing", "Trainer profiles", "BMI calculator", "Weekly schedule"],
         imagePosition: "center top",
-        link: "https://nadasobhy367-art.github.io/gym-template"
+        link: "https://nadasobhy367-art.github.io/gym-template",
+        links: [
+            { label: "Live Demo", url: "https://nadasobhy367-art.github.io/gym-template" },
+            { label: "Source Code", url: "https://github.com/nadasobhy367-art/gym-template" }
+        ]
     },
     {
         img: "images/restaurant.jpg",
@@ -65,7 +74,11 @@ const projects = [
         details: "Built a restaurant landing page focused on helping customers explore the menu, browse photos, and book reservations more easily. It includes responsive sections, animated menu tabs, a gallery lightbox, and clear calls to action.",
         highlights: ["Responsive layout", "Arabic RTL support", "Interactive menu", "Reservation section"],
         imagePosition: "center top",
-        link: "https://nadasobhy367-art.github.io/restaurant-template"
+        link: "https://nadasobhy367-art.github.io/restaurant-template",
+        links: [
+            { label: "Live Demo", url: "https://nadasobhy367-art.github.io/restaurant-template" },
+            { label: "Source Code", url: "https://github.com/nadasobhy367-art/restaurant-template" }
+        ]
     },
     {
         img: "images/dental.jpg",
@@ -75,7 +88,11 @@ const projects = [
         details: "Created a polished clinic website that helps visitors understand services, check pricing, and reach the clinic quickly. The experience includes appointment-focused sections, FAQ content, dark mode, and trust-building details.",
         highlights: ["Appointment-focused layout", "Dark mode", "FAQ accordion", "Price list and map"],
         imagePosition: "center center",
-        link: "https://nadasobhy367-art.github.io/dental-clinic"
+        link: "https://nadasobhy367-art.github.io/dental-clinic",
+        links: [
+            { label: "Live Demo", url: "https://nadasobhy367-art.github.io/dental-clinic" },
+            { label: "Source Code", url: "https://github.com/nadasobhy367-art/dental-clinic" }
+        ]
     },
     {
         img: "images/pharmacare.jpg",
@@ -87,7 +104,8 @@ const projects = [
         imagePosition: "center top",
         link: "https://nadasobhy367-art.github.io/pharmacare",
         links: [
-            { label: "View Live Project (demo sign-in)", url: "https://nadasobhy367-art.github.io/pharmacare" }
+            { label: "View Live Project (demo sign-in)", url: "https://nadasobhy367-art.github.io/pharmacare" },
+            { label: "Source Code", url: "https://github.com/nadasobhy367-art/pharmacare" }
         ],
         note: "This demo opens on a sign-in screen with demo details already filled in. Press Sign In to go straight into the app."
     },
@@ -99,7 +117,11 @@ const projects = [
         details: "Designed a bilingual skincare brand website with 6 products, category filtering, product modals, 4-step ritual section, ingredients explorer, and shopping cart.",
         highlights: ["Bilingual AR/EN toggle", "Product catalog & filter", "Shopping cart", "Custom cursor"],
         imagePosition: "center top",
-        link: "https://nadasobhy367-art.github.io/lumiere-skin"
+        link: "https://nadasobhy367-art.github.io/lumiere-skin",
+        links: [
+            { label: "Live Demo", url: "https://nadasobhy367-art.github.io/lumiere-skin" },
+            { label: "Source Code", url: "https://github.com/nadasobhy367-art/lumiere-skin" }
+        ]
     },
     {
         img: "images/chocolate.jpg",
@@ -109,7 +131,11 @@ const projects = [
         details: "Premium chocolate factory website with cinematic hero, product catalog with filters, shopping cart, 4-step production timeline, custom order section, and contact form.",
         highlights: ["Cinematic hero", "Product catalog & cart", "Production timeline", "Custom orders"],
         imagePosition: "center top",
-        link: "https://nadasobhy367-art.github.io/chocolate-factory"
+        link: "https://nadasobhy367-art.github.io/chocolate-factory",
+        links: [
+            { label: "Live Demo", url: "https://nadasobhy367-art.github.io/chocolate-factory" },
+            { label: "Source Code", url: "https://github.com/nadasobhy367-art/chocolate-factory" }
+        ]
     },
     {
         img: "images/lawfirm.jpg",
@@ -119,7 +145,11 @@ const projects = [
         details: "Dark luxury law firm website with floating particle animations, gold accents, services section, team profiles, testimonials, and contact form.",
         highlights: ["Dark & gold design", "Particle animations", "Team profiles", "Contact form"],
         imagePosition: "center top",
-        link: "https://nadasobhy367-art.github.io/law-firm"
+        link: "https://nadasobhy367-art.github.io/law-firm",
+        links: [
+            { label: "Live Demo", url: "https://nadasobhy367-art.github.io/law-firm" },
+            { label: "Source Code", url: "https://github.com/nadasobhy367-art/law-firm" }
+        ]
     },
     {
         img: "images/wordpress.jpg",
@@ -129,7 +159,11 @@ const projects = [
         details: "Professional Arabic business website with animated stats, 6 service cards, blog section, scroll progress bar, and complete footer.",
         highlights: ["Scroll progress bar", "Animated counters", "6 service cards", "Blog section"],
         imagePosition: "center top",
-        link: "https://nadasobhy367-art.github.io/webpro-site"
+        link: "https://nadasobhy367-art.github.io/webpro-site",
+        links: [
+            { label: "Live Demo", url: "https://nadasobhy367-art.github.io/webpro-site" },
+            { label: "Source Code", url: "https://github.com/nadasobhy367-art/webpro-site" }
+        ]
     },
     {
         img: "images/realestate.jpg",
@@ -139,7 +173,11 @@ const projects = [
         details: "Complete Arabic real estate platform with advanced search, property details with image gallery, favorites (localStorage), 3-property comparison table, and user reviews.",
         highlights: ["Advanced search & filters", "Image gallery", "Favorites system", "Property comparison"],
         imagePosition: "center top",
-        link: "https://nadasobhy367-art.github.io/real-estate"
+        link: "https://nadasobhy367-art.github.io/real-estate",
+        links: [
+            { label: "Live Demo", url: "https://nadasobhy367-art.github.io/real-estate" },
+            { label: "Source Code", url: "https://github.com/nadasobhy367-art/real-estate" }
+        ]
     }
 ];
 
