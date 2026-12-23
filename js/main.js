@@ -110,6 +110,20 @@ const projects = [
         note: "This demo opens on a sign-in screen with demo details already filled in. Press Sign In to go straight into the app."
     },
     {
+        img: "images/kheyout-store.jpg",
+        title: "KHEYOUT — خيوط Clothing Store",
+        desc: "Arabic RTL clothing store with a product grid, size selection, category filters, a cart drawer with a running total, and a WhatsApp order handoff.",
+        tags: ["HTML", "CSS", "JavaScript", "Arabic RTL"],
+        details: "A mobile-first Arabic clothing store built around a WhatsApp order flow. Shoppers browse a product grid with EGP prices and sale prices, filter by category, pick a size, and add items to a cart drawer that keeps a running total. At checkout the whole cart is handed to WhatsApp as a ready-to-send order message.",
+        highlights: ["Product grid & EGP pricing", "Size selection", "Cart drawer with total", "WhatsApp order handoff"],
+        imagePosition: "center top",
+        link: "https://nadasobhy367-art.github.io/clothing-store/",
+        links: [
+            { label: "Live Demo", url: "https://nadasobhy367-art.github.io/clothing-store/" },
+            { label: "Source Code", url: "https://github.com/nadasobhy367-art/clothing-store" }
+        ]
+    },
+    {
         img: "images/lumiere.jpg",
         title: "Lumiere Skin — Skincare Brand",
         desc: "Bilingual Arabic/English skincare brand catalog with product filtering, cart, and fuchsia design.",
@@ -193,7 +207,7 @@ const themeToggle = document.querySelector('.theme-toggle');
 const themeIcon = themeToggle.querySelector('i');
 const themeColorMeta = document.querySelector('meta[name="theme-color"]');
 const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-const INITIAL_PROJECTS_COUNT = 6;
+const INITIAL_PROJECTS_COUNT = 7;
 let lastFocusedElement = null;
 let textIndex = 0;
 let charIndex = 0;
