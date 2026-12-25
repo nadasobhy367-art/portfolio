@@ -39,6 +39,20 @@ const projects = [
         note: "The live demo opens on a demo sign-in screen. Pick a role and press Enter demo to look around with sample data, no account needed."
     },
     {
+        img: "images/nafha.jpg",
+        title: "Nafha — نفحة Arabic Perfume Store",
+        desc: "Arabic RTL perfume store with a hero, three collections and twelve products, live search and filtering, a side cart drawer, and a product page for every scent.",
+        tags: ["React", "TypeScript", "Tailwind CSS", "Arabic RTL"],
+        details: "Built a dark, gold-accented Arabic perfume store in React and TypeScript with Vite. Three collections and twelve scents, a live search and category filter on the shop page, a cart drawer that opens from any page, and a full product page for each scent. Motion and transitions come from Framer Motion, the interface is built on Radix-based shadcn/ui components with react-router for the pages, and the Arabic type is set in Amiri and Tajawal.",
+        highlights: ["React + TypeScript", "Live search & filtering", "Side cart drawer", "Product page per scent"],
+        imagePosition: "center top",
+        link: "https://nadasobhy367-art.github.io/nafha/",
+        links: [
+            { label: "Live Demo", url: "https://nadasobhy367-art.github.io/nafha/" },
+            { label: "Source Code", url: "https://github.com/nadasobhy367-art/nafha" }
+        ]
+    },
+    {
         img: "images/pharmaplus.jpg",
         title: "Pharma+ — React Pharmacy App",
         desc: "A React + Vite pharmacy app with product catalog, cart, stock validation, and admin dashboard.",

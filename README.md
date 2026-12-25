@@ -8,7 +8,7 @@ One-page portfolio for a front-end developer who builds Arabic and English busin
 
 ## What it does
 
-- Project grid with detail modals for 11 client-style sites: clinics, restaurants, gyms, pharmacy, real estate, skincare
+- Project grid with detail modals for 12 client-style sites: clinics, restaurants, gyms, pharmacy, real estate, skincare, perfume
 - Typing hero, scroll-reveal animations and a dark/light theme toggle
 - Services and skills sections, plus a CV download (`Nada_Sobhy_CV.pdf`)
 - Contact links to email, LinkedIn and GitHub
