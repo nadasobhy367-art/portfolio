@@ -28,7 +28,7 @@ const projects = [
         role: "Built the entire React and Tailwind CSS front end for NOURA AI, implemented front-end security features, and contributed to back-end development.",
         desc: "Role-based healthcare platform for AI-assisted cancer screening, with a bilingual Arabic/English interface and protected routes.",
         tags: ["React", "Tailwind CSS", "JavaScript", "Healthcare"],
-        details: "Graduation project. Role-based interfaces for admin, doctor, nurse and patient, a bilingual Arabic/English UI with dark mode, and front-end security including route protection, session timeout and input sanitization. The front end talks to a Python API that serves the four detection models. Reviewed with a radiologist, who said the real time cost is comparing scans over time for follow-up, not the first read.",
+        details: "Graduation project. Role-based interfaces for admin, doctor, nurse and patient, a bilingual Arabic/English UI with dark mode, and front-end security including route protection, session timeout and input sanitization. The front end talks to a Python API that serves the four detection models. Built with feedback from a practising radiologist: the real time cost sits in comparing scans over time, not in the first read.",
         highlights: ["Role-based access", "Bilingual AR/EN UI", "Route protection & sessions", "Python model API"],
         imagePosition: "center top",
         link: "https://nadasobhy367-art.github.io/noura-ai/",
